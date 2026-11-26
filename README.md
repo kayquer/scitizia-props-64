@@ -1,5 +1,7 @@
 # Scitizia: 156 props low poly em glTF/GLB com visual retrô de 64 bits
 
+🇧🇷 Português · **🇬🇧 [Read in English](README.en.md)**
+
 ![Mosaico com os 156 props low poly: cones, fardos de feno, pneus, placas de curva, cercas, caixas, paletes, arvoretas, pedras, ferramentas, cadeiras, móveis de loja, bancos, postes e hidrantes](docs/props-low-poly-64-bits.jpg)
 
 https://github.com/user-attachments/assets/b5d738ac-eb3c-40ea-8ed1-9341df787d7e
