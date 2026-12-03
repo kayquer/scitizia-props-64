@@ -2,7 +2,7 @@
 
 🇬🇧 [English](README.md) · 🇧🇷 [Português](README.pt-BR.md) · 🇪🇸 **Español**
 
-**[Descargar gratis en itch.io](https://kkyqr.itch.io/scitizia-props-64)** (donación opcional)
+**[Descarga gratuita](https://kkyqr.itch.io/scitizia-props-64)** (donación opcional)
 
 **Scitizia Props 64** (Scitizia: props 64 bits) es una colección gratuita de **156 objetos de escenario low poly**, con el aspecto retro de las consolas de 64 bits: borde de carretera de rally, parque de asistencia, concesionario y ciudad. **81 se rompen**: el mismo archivo trae el objeto entero y las piezas prefracturadas. Se hicieron para el juego Kaltror Rally; todo es genérico, sin marcas reales.
 
